@@ -1,0 +1,8 @@
+apiVersion: kaptain.org/1.39
+kind: layer-and-layerset-build
+metadata:
+  description: "Layerset composing quality checks and the Rust cross build for services built as static binaries"
+
+spec:
+  layers:
+    - layerset-and-layer-build:[1.7]
